@@ -1,0 +1,30 @@
+{
+  "name": "Kim’s",
+  "apps": [
+    {
+      "name": "Kim’s",
+      "bundleIdentifier": "XTL-K72LQCP6ST.pt.iptv.streamlab",
+      "developerName": "Joaquim Paiva",
+      "localizedDescription": "Leitor de IPTV.",
+      "iconURL": "https://github.com/JoaquimPaiva.png",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "58",
+          "date": "2026-12-26",
+          "downloadURL": "https://github.com/JoaquimPaiva/JoaquimPaiva/releases/download/v2.0/Kims-1.0.0-58.ipa",
+          "size": 76157191,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSCameraUsageDescription": "Ler o código QR do fornecedor.",
+          "NSFaceIDUsageDescription": "Proteger contas guardadas e controlo parental."
+        }
+      }
+    }
+  ],
+  "news": []
+}
